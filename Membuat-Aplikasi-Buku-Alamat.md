@@ -268,5 +268,120 @@
 
     ![20](https://user-images.githubusercontent.com/62318295/79067590-9f002600-7cea-11ea-84a7-ca0d0f87701e.PNG)
    
-
+**Menambahkan Data Baru**
     
+60. Buka file api.service.ts, tambahkan skrip kodenya seperti sebagai berikut.
+
+    ![1](https://user-images.githubusercontent.com/62318295/79105706-62d8ce00-7d9b-11ea-915b-a0f044569c7c.PNG)
+
+    ApiService digunakan untuk mengakses service yang menghubungkan aplikasi Angular dengan API Codeigniter yang terapat pada server. MatDialogRef digunakan untuk menutup dialog setelah data berhasil disimpan oleh fungsi simpan(data).
+
+61. Buka file tambah-alamat.component.ts. sesuaikan skrip kodenya seperti di bawah ini.
+
+    ![2](https://user-images.githubusercontent.com/62318295/79105709-63716480-7d9b-11ea-8f32-92945b3ed0a3.PNG)
+
+    Parameter data pada fungsi simpan() diperoleh dari trigger tombol yang terdapat pada tambah-alamat.component.html. Parameter data tersebut merupakan objek yang berisi data-data formulir yang diisi oleh pengguna.
+
+62. Buka file tambah-alamat.component.html, sesuaikan kodenya seperti berikut
+
+    ![3](https://user-images.githubusercontent.com/62318295/79105711-6409fb00-7d9b-11ea-94a4-e344b8b99b5c.PNG)
+
+    ![4](https://user-images.githubusercontent.com/62318295/79105698-60767400-7d9b-11ea-972d-d4b67c79fd07.PNG)
+
+63. Pada app.module.ts tambahkan modul Form 
+
+    ![5](https://user-images.githubusercontent.com/62318295/79105700-61a7a100-7d9b-11ea-8dca-01d4dfa84741.PNG)
+
+**Membuat List Daftar Alamat Otomatis Diperbarui**
+
+64. Buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini
+
+    ![6](https://user-images.githubusercontent.com/62318295/79105704-62403780-7d9b-11ea-9b2a-6e56637c30b7.PNG)
+
+**Menampilkan Data**
+
+65. Pada file app.component.html, sesuaiakan trigger pada tombol yang membuka dialog detail data dengan menambahkan kode berikut
+
+    ![1](https://user-images.githubusercontent.com/62318295/79106324-7afd1d00-7d9c-11ea-93e8-95a9acf39bac.PNG)
+
+66. Sesuaikan kode seperti di bawah ini dalam file app.component.ts
+
+    ![2](https://user-images.githubusercontent.com/62318295/79106329-7c2e4a00-7d9c-11ea-9e27-be4e9b3e4c98.PNG)
+
+67. Sesuaikan kode dalam file detail-alamat.component.ts seperti berikut
+
+    ![3](https://user-images.githubusercontent.com/62318295/79106330-7cc6e080-7d9c-11ea-8932-63b8da98286d.PNG)
+
+68. Sesuaikan kode dalam detail-alamat.component.html seperti berikut
+
+    ![4](https://user-images.githubusercontent.com/62318295/79106332-7d5f7700-7d9c-11ea-8645-998535e4f2a2.PNG)
+
+69. Tampilannya seperti di bawah ini.
+
+    ![5](https://user-images.githubusercontent.com/62318295/79106334-7df80d80-7d9c-11ea-8525-3b2693f5f2dd.PNG)
+
+**Memperbarui Data**
+
+70. Buka file app.component.html dan pada tombol Edit Data tambahkan perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
+
+    ![1](https://user-images.githubusercontent.com/62318295/79106756-4ccc0d00-7d9d-11ea-965c-e64d695b2eb7.PNG)
+
+71. Sesuaikan kode pada app.component.ts
+
+    ![2](https://user-images.githubusercontent.com/62318295/79106759-4d64a380-7d9d-11ea-9c0f-ae62c2065ea6.PNG)
+
+72. Sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini
+
+    ![3](https://user-images.githubusercontent.com/62318295/79106744-49d11c80-7d9d-11ea-8c63-a72518d8d2da.PNG)
+
+73. Sesuaikan kode pada app.component.ts menjadi seperti berikut ini
+
+    ![4](https://user-images.githubusercontent.com/62318295/79106751-4b9ae000-7d9d-11ea-9a55-e0f9e418e112.PNG)
+
+74. Tampilan sebelum dan sesudah memprbarui data
+
+    Sebelum
+
+    ![5](https://user-images.githubusercontent.com/62318295/79106752-4b9ae000-7d9d-11ea-99ef-9b22d20f0a5f.PNG)
+
+    Sesudah
+
+    ![5a](https://user-images.githubusercontent.com/62318295/79106754-4c337680-7d9d-11ea-9b2f-b6e6b28c7d07.PNG)
+    
+**Menghapus Data**
+
+75. Pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut ini
+
+    ![1](https://user-images.githubusercontent.com/62318295/79107251-45f1ca00-7d9e-11ea-9407-e5619694cfc5.PNG)
+
+76. Tambahkan paramter id data pada hapus tombol
+
+    ![2](https://user-images.githubusercontent.com/62318295/79107253-4722f700-7d9e-11ea-9488-93a428f8d592.PNG)
+
+77. Tampilan Sebelum dan sesudah di hapus
+
+    Sebelum
+
+    ![3a](https://user-images.githubusercontent.com/62318295/79107254-47bb8d80-7d9e-11ea-9021-1abbbd2dbc3f.PNG)
+
+    Sesudah
+
+    ![3b](https://user-images.githubusercontent.com/62318295/79107256-48542400-7d9e-11ea-89c4-7bbfe80d4739.PNG)
+
+**Mendistribusikan Aplikasi ke Website**
+
+78. Masukkan perintah **ng build --base-href ./** pada Command Prompt untuk mendistribusikan aplikasi Angular agar dapat dijalankan pada browser.
+
+    ![1](https://user-images.githubusercontent.com/62318295/79107607-dd571d00-7d9e-11ea-832b-fbb925261e23.PNG)
+
+79. Perintah tersebut akan menciptakan folder dist pada proyek Angular.
+
+    ![2](https://user-images.githubusercontent.com/62318295/79107609-df20e080-7d9e-11ea-9a09-1ef141467b28.PNG)
+
+80. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat.
+
+    ![3](https://user-images.githubusercontent.com/62318295/79107610-dfb97700-7d9e-11ea-8bf9-70023f2c4084.PNG)
+
+81. Akses melalui browser dengan alamat localhost/buku-alamat
+
+    ![4](https://user-images.githubusercontent.com/62318295/79107611-e0520d80-7d9e-11ea-8b7f-b468a079f718.PNG)
